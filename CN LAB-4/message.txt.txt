@@ -1,2 +1,0 @@
-Hello Server!
-This is TCP Client
